@@ -1863,9 +1863,7 @@ ul {
   font-size: 0.9rem;
 }
 
-.contact-form {
-  display: grid;
-  gap: 8px;
+.contact__card {
   padding: clamp(20px, 3vw, 32px);
   border: 2px solid var(--line);
   border-radius: 26px;
@@ -1873,51 +1871,12 @@ ul {
   box-shadow: var(--shadow-soft);
 }
 
-.contact-form label {
-  font-weight: 800;
-}
-
-.contact-form input,
-.contact-form select,
-.contact-form textarea {
-  width: 100%;
-  margin-bottom: 10px;
-  padding: 12px 14px;
-  border: 2px solid #8f7f62;
-  border-radius: 14px;
-  background: #fff;
-  color: var(--ink);
-  font: inherit;
-}
-
-.contact-form textarea {
-  min-height: 130px;
-  resize: vertical;
-}
-
-.contact-form__submit {
-  justify-self: start;
-  padding: 13px 26px;
-  border: 2px solid #123723;
-  border-radius: 16px;
-  background: var(--forest);
-  box-shadow: 0 5px 0 #123723;
-  color: #fff8e9;
+.contact .contact__email {
+  color: var(--orange-deep);
   font-family: var(--font-display);
-  font-size: 1.1rem;
+  font-size: clamp(0.95rem, 2vw, 1.5rem);
   font-weight: 700;
-  line-height: 1.2;
-  cursor: pointer;
-}
-
-.contact-form__submit:hover {
-  background: var(--forest-deep);
-}
-
-.contact-form__note {
-  margin-top: 10px;
-  color: var(--ink-soft);
-  font-size: 0.88rem;
+  line-height: 1.3;
   overflow-wrap: anywhere;
 }
 

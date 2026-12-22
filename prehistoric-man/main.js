@@ -65,30 +65,3 @@ if (!('IntersectionObserver' in window) || reduceMotion) {
 document.querySelectorAll('[data-year]').forEach((item) => {
   item.textContent = String(new Date().getFullYear());
 });
-
-function buildContactMailto(form) {
-  const data = new FormData(form);
-  const name = data.get('name').trim();
-  const message = data.get('message').trim();
-  const subject = `Prehistoric Man: ${data.get('topic')}`;
-  const body = (name ? `${message}\n\n${name}` : message).replace(/\r?\n/g, '\r\n');
-  return `${form.action}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-}
-
-const contactForm = document.querySelector('[data-contact-form]');
-
-if (contactForm) {
-  const { message } = contactForm.elements;
-
-  message.addEventListener('input', () => message.setCustomValidity(''));
-
-  contactForm.addEventListener('submit', (event) => {
-    event.preventDefault();
-    if (!message.value.trim()) {
-      message.setCustomValidity('Please write a message.');
-      message.reportValidity();
-      return;
-    }
-    window.location.href = buildContactMailto(contactForm);
-  });
-}
