@@ -18,7 +18,7 @@ th{background:#f4f4f4}
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p><em>Last updated: December 21, 2026</em></p>
+<p><em>Last updated: December 24, 2026</em></p>
 <p>This Privacy Policy explains what information the mobile game <strong>Prehistoric Man</strong> (the &ldquo;App&rdquo;, package name <code>com.prehistoricman.app</code>) collects, how it is used and shared, how long it is kept and how you can have it deleted. The App is developed and published by <strong>Viktor Panasiuk</strong> (&ldquo;we&rdquo;, &ldquo;us&rdquo;), who is responsible for the processing of your information.</p>
 <p>By using the App, you agree to this policy. If you don&rsquo;t agree, please don&rsquo;t use the App.</p>
 
@@ -31,12 +31,14 @@ th{background:#f4f4f4}
 <tr><td>Crash and error reports, diagnostics, random installation identifier</td><td>Finding and fixing bugs</td><td>Sentry (crash reporting service)</td><td>Yes, encrypted</td></tr>
 <tr><td>IP address, platform, App version, update channel, random installation identifier</td><td>Downloading game updates</td><td>Expo (update service)</td><td>Yes, encrypted</td></tr>
 <tr><td>IP address, App version, requested file names</td><td>Downloading optional high-quality graphics and content packs, only when you tap the button, buy a pack or confirm a pack download</td><td>Cloudflare (content delivery network)</td><td>Yes, encrypted</td></tr>
+<tr><td>IP address, device and system information, ad views and taps, diagnostics</td><td>Showing an optional ad you choose to watch, preventing ad fraud</td><td>Google (AdMob)</td><td>Yes, encrypted</td></tr>
+<tr><td>Purchase details (product, purchase token, payment status)</td><td>Delivering the coin packs you buy</td><td>Google (Google Play Billing)</td><td>Yes, encrypted</td></tr>
 </table>
 </div>
-<p>The App has no accounts of its own (signing in to Google Play Games is optional), no ads, no in-app purchases for real money and no analytics or advertising tracking. We don&rsquo;t sell your data and don&rsquo;t use it for advertising or profiling.</p>
+<p>The App has no accounts of its own (signing in to Google Play Games is optional) and no advertising profiles: its ads are optional, not personalized and requested as child-directed, and the App doesn&rsquo;t use the Android advertising ID. We don&rsquo;t sell your data.</p>
 
 <h2>Data stored only on your device</h2>
-<p>Game progress, coins, inventory, play statistics, checkpoints and settings are stored locally on your device. They are never sent to us; only the achievements, scores and cloud save described under Google Play Games are sent to Google, and only if you sign in. You can delete them at any time: <strong>Reset progress</strong> in Settings deletes progress and checkpoints (your settings are kept), and Reset progress deletes only data on your device: the cloud save stays in your Google account until you delete it in the Google Play Games app or your Google account settings. Uninstalling the App or clearing its data in Android settings deletes everything.</p>
+<p>Game progress, coins, inventory, play statistics, checkpoints and settings are stored locally on your device. They are never sent to us; only the achievements, scores and cloud save described under Google Play Games are sent to Google, and only if you sign in. You can delete them at any time by uninstalling the App or clearing its data in Android settings.</p>
 
 <h2>Data sent from your device</h2>
 <h3>Crash and error reports (Sentry)</h3>
@@ -64,34 +66,45 @@ th{background:#f4f4f4}
 <h3>High-quality graphics and content packs (Cloudflare)</h3>
 <p>The App ships with standard-quality graphics. If you tap <strong>Load high quality assets</strong> in Settings &rarr; Graphics, the App downloads the high-quality images for your App version from a content delivery network run by <a href="https://www.cloudflare.com">Cloudflare</a> (Cloudflare, Inc.) and stores them in the App&rsquo;s private storage on your device. The high-quality graphics are not downloaded unless you tap the button. The content packs of the store (Christmas and Tundra) are downloaded only for packs you use: when you buy a pack, the App downloads it right away; when you open a chapter or start a game that uses a pack that isn&rsquo;t on your device yet, the App asks you to download it first. It warns you before using mobile data, and downloads the pack&rsquo;s images and sounds from the same network into the App&rsquo;s private storage. As with any internet request, Cloudflare receives your IP address, the App version in the file path, the names of the requested files and standard request headers; no game data or identifier is sent. See <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare&rsquo;s privacy policy</a>.</p>
 
+<h3>Optional ads (Google AdMob)</h3>
+<p>After you lose a run, the App may offer to continue it if you watch a video ad. An ad is shown only if you tap that button. The ads come from <a href="https://admob.google.com">Google AdMob</a> (Google LLC). To have an ad ready, the App requests one from Google while you use it, even if you never watch it. With these requests Google receives your IP address (which can show your approximate location), device and system information, diagnostics, and whether an ad was shown, watched or tapped.</p>
+<p>Because children play the App, every ad request is marked as child-directed, asks only for non-personalized ads and is limited to ads rated for general audiences (G). The App doesn&rsquo;t have access to the Android advertising ID. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from apps that use its services</a> and <a href="https://policies.google.com/privacy">Google&rsquo;s privacy policy</a>.</p>
+
+<h3>Coin packs (Google Play Billing)</h3>
+<p>You can buy packs of in-game coins with real money. Google Play handles the payment: we never see or receive your card or other payment details. The App receives the product, a purchase token and the payment status from Google Play and keeps the token on your device, so that each purchase is delivered exactly once. In Play Console we can see orders (order number, product, price, date, country). Purchases can be limited with a password or parental controls in the Google Play settings.</p>
+
 <h2>How we use the data</h2>
 <p>We use the data described above only to:</p>
 <ul>
 <li>deliver game updates and the optional high-quality graphics and content packs to your device;</li>
 <li>show your Play Games achievements and leaderboard scores and keep your progress backup, if you sign in;</li>
+<li>show the optional ads you choose to watch;</li>
+<li>deliver the coin packs you buy and handle refunds;</li>
 <li>detect, diagnose and fix crashes, errors and performance problems.</li>
 </ul>
 <p>Where the EU / UK General Data Protection Regulation applies, the legal basis for this processing is our legitimate interest in providing a working, up-to-date App.</p>
 
 <h2>Sharing</h2>
-<p>We share data only with the service providers named above (Sentry, Expo, Cloudflare and, if you sign in to Play Games, Google), which process it on our behalf and under their own privacy and security commitments. Their servers may be located in the United States or other countries outside your own. We may also disclose information if required by law. We don&rsquo;t sell, rent or trade your data and don&rsquo;t share it with advertisers or data brokers.</p>
+<p>We share data only with the service providers named above (Sentry, Expo, Cloudflare and Google), which process it on our behalf or, for Google&rsquo;s ads, payments and Play Games, under their own privacy policies. Their servers may be located in the United States or other countries outside your own. We may also disclose information if required by law. We don&rsquo;t sell, rent or trade your data and don&rsquo;t share it with data brokers. Data for ads goes only to Google AdMob, as described above.</p>
 
 <h2>Security</h2>
 <p>All data the App sends over the internet is encrypted in transit (HTTPS / TLS). Access to crash reports is limited to the developer and protected by the provider&rsquo;s account security.</p>
 
 <h2>Retention and deletion</h2>
 <ul>
-<li><strong>On your device</strong>: kept until you use Reset progress (which doesn&rsquo;t delete your Play Games cloud save), clear the App&rsquo;s data or uninstall the App.</li>
+<li><strong>On your device</strong>: kept until you clear the App&rsquo;s data or uninstall the App.</li>
 <li><strong>Crash reports</strong>: deleted automatically by Sentry after its retention period, at most 90 days.</li>
 <li><strong>Update requests</strong>: kept by Expo according to its privacy policy.</li>
 <li><strong>Play Games</strong>: achievements, leaderboard scores and your saved game are kept by Google until you delete them in the Google Play Games app or your Google account.</li>
+<li><strong>Ads and purchases</strong>: kept by Google according to its privacy policy; purchase tokens on your device stay until you clear the App&rsquo;s data or uninstall it.</li>
 <li><strong>High-quality graphics and content packs</strong>: the downloaded images and sounds stay on your device until you clear the App&rsquo;s data or uninstall it (images of older App versions are deleted on the next download); Cloudflare keeps request logs according to its privacy policy.</li>
 </ul>
 <p id="request-deletion"><strong>How to request deletion.</strong> Choose the route that matches the data:</p>
 <ul>
 <li><strong>Crash reports</strong>: email <a href="mailto:viktor.panasiuk97+support@gmail.com">viktor.panasiuk97+support@gmail.com</a>;</li>
 <li><strong>Player profile, achievements, leaderboard scores and saved game</strong>: delete them in the Google Play Games app or your Google account settings;</li>
-<li><strong>Data on your device</strong>: use Reset progress in Settings, or uninstall the App.</li>
+<li><strong>Data on your device</strong>: uninstall the App or clear its data in Android settings. This doesn&rsquo;t delete your Play Games cloud save;</li>
+<li><strong>Ads and purchases</strong>: Google holds this data; manage it in your Google account settings.</li>
 </ul>
 <p>Because the App has no accounts and reports aren&rsquo;t linked to your identity, we usually can&rsquo;t tell which reports came from your device. If you want your data deleted, email us at the address below with your device model and the approximate date of the problem, and we&rsquo;ll delete any matching reports. Uninstalling the App stops all data collection and discards the installation identifiers.</p>
 
@@ -99,11 +112,11 @@ th{background:#f4f4f4}
 <p>Depending on where you live (for example under the GDPR or California privacy laws), you may have the right to access, correct or delete your personal data, object to or restrict its processing, and lodge a complaint with your local data protection authority. To exercise these rights, contact us using the email below. We won&rsquo;t discriminate against you for exercising them.</p>
 
 <h2>Permissions</h2>
-<p>The App doesn&rsquo;t request access to your location, camera, microphone, contacts, photos or files. It uses only the internet connection (for updates, crash reports, Play Games and the optional high-quality graphics and content pack downloads) and permission to adjust audio settings (to play game sounds and music).</p>
+<p>The App doesn&rsquo;t request access to your location, camera, microphone, contacts, photos or files. It uses only the internet connection (for updates, crash reports, Play Games, ads, purchases and the optional high-quality graphics and content pack downloads) and permission to adjust audio settings (to play game sounds and music).</p>
 <p>On Android 13 and newer the App also asks for permission to show notifications. It uses it only for an optional daily reminder to play, with a fun fact. Reminders are scheduled locally on your device: no push token or identifier is created or sent, and no server is involved. You can decline the permission or turn notifications off at any time in Android settings; the game works the same without them.</p>
 
 <h2>Children</h2>
-<p>The App is a game suitable for all ages. It doesn&rsquo;t ask for or knowingly collect personal information such as names, email addresses or location from anyone, including children under 13. Play Games sign-in is optional and handled by Google under its own policies for children&rsquo;s accounts. The technical data described above is used only to support the App&rsquo;s internal operation (updates, graphics and content pack downloads, bug fixing and optional Play Games achievements, leaderboards and cloud save), never for advertising, profiling or behavioral tracking. If you believe a child has provided us with personal information, contact us and we will delete it.</p>
+<p>The App is a game suitable for all ages. It doesn&rsquo;t ask for or knowingly collect personal information such as names, email addresses or location from anyone, including children under 13. Play Games sign-in is optional and handled by Google under its own policies for children&rsquo;s accounts. The technical data described above is used only to support the App&rsquo;s internal operation (updates, graphics and content pack downloads, bug fixing, purchases and optional Play Games achievements, leaderboards and cloud save) and to show contextual, child-directed ads, never for personalized advertising, profiling or behavioral tracking. If you believe a child has provided us with personal information, contact us and we will delete it.</p>
 
 <h2>Changes to this policy</h2>
 <p>If this policy changes, the updated version will be published on this page with a new &ldquo;Last updated&rdquo; date. Significant changes will also be noted in the App&rsquo;s release notes.</p>
