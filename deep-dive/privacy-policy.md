@@ -43,4 +43,4 @@ Updates to this policy are published on this page with a new "Last updated" date
 
 ## Contact
 
-Viktor Panasiuk, [viktor.panasiuk97+support@gmail.com](mailto:viktor.panasiuk97+support@gmail.com)
+Viktor Panasiuk, [viktor.panasiuk97+deep.dive@gmail.com](mailto:viktor.panasiuk97+deep.dive@gmail.com)
