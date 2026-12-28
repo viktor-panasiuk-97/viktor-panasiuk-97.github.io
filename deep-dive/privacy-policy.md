@@ -1,8 +1,8 @@
-# Deep Dive — Privacy Policy
+# SubDrill: Deep Sea Miner — Privacy Policy
 
 *Last updated: December 28, 2026*
 
-This policy explains what information the Android game **Deep Dive** (package `com.deepdive.app`, the "App") handles. The App is developed and published by **Viktor Panasiuk** ("we").
+This policy explains what information the Android game **SubDrill: Deep Sea Miner** (package `com.subdrill.app`, the "App") handles. The App is developed and published by **Viktor Panasiuk** ("we").
 
 ## Summary
 
@@ -31,8 +31,6 @@ Reports don't include your name, email address, contacts or location. The servic
 
 - **Internet**: downloading game updates and sending crash reports.
 - **Vibration**: drill and warning feedback.
-- **System settings**: screen brightness control.
-- **Storage and display over other apps**: declared by the App's build framework; the App doesn't use them to read your files or collect data.
 
 The App doesn't request access to your location, camera, microphone or contacts.
 
