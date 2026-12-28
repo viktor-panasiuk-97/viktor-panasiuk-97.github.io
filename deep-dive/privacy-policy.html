@@ -15,21 +15,30 @@ a{color:#0969da}
 <p><em>Last updated: December 28, 2026</em></p>
 <p>This policy explains what information the Android game <strong>Deep Dive</strong> (package <code>com.deepdive.app</code>, the "App") handles. The App is developed and published by <strong>Viktor Panasiuk</strong> ("we").</p>
 <h2>Summary</h2>
-<p>The App has no accounts, ads, analytics, crash reporting or in-app purchases. We don't collect your name, email address, location or contacts, and we don't sell your data.</p>
+<p>The App has no accounts, ads, analytics or in-app purchases. It sends crash reports so we can fix bugs. We don't collect your name, email address, location or contacts, and we don't sell your data.</p>
 <h2>Data stored on your device</h2>
 <p>Game progress, inventory, credits, player profile and settings are stored locally on your device and are never sent to us. Depending on your Android backup settings, Google may include this data in your device backup to your Google account.</p>
 <h2>Game updates (Expo)</h2>
 <p>The App checks the update service of <a href="https://expo.dev">Expo</a> (650 Industries, Inc.) for new versions of the game and downloads them. This request sends your IP address and technical information needed to deliver the right update: platform, App version, update channel and a random installation identifier. It doesn't include your game data. The data is encrypted in transit and handled under <a href="https://expo.dev/privacy">Expo's privacy policy</a>. Their servers may be located outside your country.</p>
+<h2>Crash reports (Sentry)</h2>
+<p>To find and fix bugs, the App sends crash and error reports to <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). A report may include:</p>
+<ul>
+<li>the error, its stack trace and what happened shortly before it: screens visited, taps and technical events;</li>
+<li>device and system information: model, manufacturer, operating system, screen size, language, time zone, App version, memory, storage and battery state;</li>
+<li>the start and end of App sessions, used to measure how often the App crashes;</li>
+<li>a random installation identifier, not linked to your name, Google account or advertising ID.</li>
+</ul>
+<p>Reports don't include your name, email address, contacts or location. The service is configured not to store IP addresses. Reports are encrypted in transit and deleted by Sentry after its retention period, at most 90 days. See <a href="https://sentry.io/privacy/">Sentry's privacy policy</a>. Their servers are located in the United States.</p>
 <h2>Permissions</h2>
 <ul>
-<li><strong>Internet</strong>: downloading game updates.</li>
+<li><strong>Internet</strong>: downloading game updates and sending crash reports.</li>
 <li><strong>Vibration</strong>: drill and warning feedback.</li>
 <li><strong>System settings</strong>: screen brightness control.</li>
 <li><strong>Storage and display over other apps</strong>: declared by the App's build framework; the App doesn't use them to read your files or collect data.</li>
 </ul>
 <p>The App doesn't request access to your location, camera, microphone or contacts.</p>
 <h2>Retention and deletion</h2>
-<p>Data on your device is kept until you clear the App's data or uninstall it. Device backups are managed in your Google account settings. Update request logs are kept by Expo according to its privacy policy.</p>
+<p>Data on your device is kept until you clear the App's data or uninstall it. Device backups are managed in your Google account settings. Crash reports are deleted as described above; to request deletion earlier, email us. Update request logs are kept by Expo according to its privacy policy.</p>
 <h2>Your rights</h2>
 <p>Depending on where you live (for example under the GDPR or California privacy laws), you may have the right to access, correct or delete your personal data, object to its processing and complain to your data protection authority. Contact us to exercise these rights.</p>
 <h2>Children</h2>
